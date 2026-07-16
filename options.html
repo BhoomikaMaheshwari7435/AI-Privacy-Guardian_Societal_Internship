@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>AI Privacy Guardian Settings</title>
+
+    <style>
+
+        body{
+
+            font-family:Arial, Helvetica, sans-serif;
+
+            margin:30px;
+
+            background:#f4f7fb;
+
+            color:#333;
+        }
+
+        h1{
+
+            color:#1976d2;
+        }
+
+        .card{
+
+            background:white;
+
+            padding:20px;
+
+            border-radius:10px;
+
+            box-shadow:0 2px 8px rgba(0,0,0,.1);
+
+            max-width:500px;
+        }
+
+        label{
+
+            display:block;
+
+            margin:15px 0;
+        }
+
+        button{
+
+            padding:10px 20px;
+
+            background:#1976d2;
+
+            color:white;
+
+            border:none;
+
+            border-radius:6px;
+
+            cursor:pointer;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>AI Privacy Guardian</h1>
+
+<h3>Settings</h3>
+
+<label>
+
+<input
+type="checkbox"
+id="highSensitivity">
+
+Enable High Sensitivity Scan
+
+</label>
+
+<label>
+
+<input
+type="checkbox"
+id="showCategories"
+checked>
+
+Show Privacy Categories
+
+</label>
+
+<label>
+
+<input
+type="checkbox"
+id="showRecommendations"
+checked>
+
+Show Recommendations
+
+</label>
+
+<br><br>
+
+<button id="saveBtn">
+
+Save Settings
+
+</button>
+
+<p id="status"></p>
+
+</div>
+
+<script src="options.js"></script>
+
+</body>
+
+</html>
+
+<!-- Settings Page for AI Privacy Guardian
+ Progress
+1.  privacyRules.js
+2.  analyzer.js
+3.  recommendation.js
+4.  content.js
+5.  background.js
+6.  popup.js
+7.  popup.html
+8.  popup.css
+9.  manifest.json
+10. utils.js
+11. options.html
+12. options.js -->

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AI Privacy Guardian</title>
+
+    <link rel="stylesheet" href="popup.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🛡 AI Privacy Guardian</h1>
+
+    <p class="subtitle">
+        Offline Privacy Policy Analyzer
+    </p>
+
+    <button id="scanButton">
+
+        🔍 Scan Current Website
+
+    </button>
+
+
+    <!-- ===================== -->
+    <!-- Score Card -->
+    <!-- ===================== -->
+
+    <div class="card">
+
+        <h2>Privacy Score</h2>
+
+        <div id="privacyScore">
+
+            --
+
+        </div>
+
+        <div id="riskLevel">
+
+            Waiting...
+
+        </div>
+
+    </div>
+
+
+    <!-- ===================== -->
+    <!-- Statistics -->
+    <!-- ===================== -->
+
+    <div class="card">
+
+        <h2>Statistics</h2>
+
+        <table>
+
+            <tr>
+
+                <td><strong>Raw Risk</strong></td>
+
+                <td id="rawScore">0</td>
+
+            </tr>
+
+            <tr>
+
+                <td><strong>Positive Score</strong></td>
+
+                <td id="positiveScore">0</td>
+
+            </tr>
+
+            <tr>
+
+                <td><strong>Confidence</strong></td>
+
+                <td id="confidence">0%</td>
+
+            </tr>
+
+        </table>
+
+    </div>
+
+
+    <!-- ===================== -->
+    <!-- Risks -->
+    <!-- ===================== -->
+
+    <div class="card">
+
+        <h2>⚠ Detected Risks</h2>
+
+        <ul id="findings">
+
+            <li>
+
+                Scan a website to view results.
+
+            </li>
+
+        </ul>
+
+    </div>
+
+
+    <!-- ===================== -->
+    <!-- Positive -->
+    <!-- ===================== -->
+
+    <div class="card">
+
+        <h2>✅ Positive Privacy Practices</h2>
+
+        <ul id="positiveFindings">
+
+            <li>
+
+                No analysis yet.
+
+            </li>
+
+        </ul>
+
+    </div>
+
+
+    <!-- ===================== -->
+    <!-- Categories -->
+    <!-- ===================== -->
+
+    <div class="card">
+
+        <h2>📊 Category Summary</h2>
+
+        <ul id="categories">
+
+            <li>
+
+                No categories detected.
+
+            </li>
+
+        </ul>
+
+    </div>
+
+
+    <!-- ===================== -->
+    <!-- Recommendation -->
+    <!-- ===================== -->
+
+    <div class="card">
+
+        <h2>💡 Recommendations</h2>
+
+        <ul id="recommendations">
+
+            <li>
+
+                Recommendations will appear here.
+
+            </li>
+
+        </ul>
+
+    </div>
+
+</div>
+
+
+<!-- ===================== -->
+<!-- Scripts -->
+<!-- ===================== -->
+
+<script src="privacyRules1.js"></script>
+
+<script src="privacyRules2.js"></script>
+
+<script src="privacyRules3.js"></script>
+
+<script src="positiveRules.js"></script>
+
+<script src="analyzer.js"></script>
+
+<script src="recommendation.js"></script>
+
+<script src="popup.js"></script>
+
+</body>
+
+</html>
